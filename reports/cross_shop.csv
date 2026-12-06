@@ -53,6 +53,7 @@ R団のミュウツーex,064/084,cardrush,その他,,400000,hareruya2,P3,,300000
 ゼクロム,055/053,cardrush,BW1,,120000,hareruya2,BW1-w,,60000,60000,2.0
 ギラティナ,051/096,torecolo,PT1,,80000,hareruya2,Pt1,,22000,58000,3.64
 ピカチュウ,227/S-P,hareruya2,S-P,,400000,yuyutei,spromo-300,,348000,52000,1.15
+おきがえピカチュウ,099/XY-P,yuyutei,xypromo-100,,150000,hareruya2,XY-P,,100000,50000,1.5
 おきがえピカチュウ,099/XY-P,dorasuta,,,150000,hareruya2,XY-P,,100000,50000,1.5
 お公家さまと舞妓はんピカチュウ,221/XY-P,cardrush,その他,,150000,hareruya2,XY-P,,100000,50000,1.5
 カイオーガex,011/ADV-P,torecolo,ADV-P,,150000,hareruya2,AD-P,,100000,50000,1.5
@@ -131,7 +132,6 @@ MゲンガーEX,097/088,torecolo,XY4,,200000,hareruya2,XY4,,180000,20000,1.11
 アルセウス,058/090,cardrush,DPt4-B,,23000,hareruya2,Pt4,,8000,15000,2.88
 アルセウス,065/090,cardrush,DPt4-B,,23000,hareruya2,Pt4,,8000,15000,2.88
 アルセウス,076/090,cardrush,DPt4-B,,23000,hareruya2,Pt4,,8000,15000,2.88
-ウインディ,010/090,cardrush,DPt2-B,,20000,hareruya2,Pt2,,5000,15000,4.0
 キュウコンex,018/083,torecolo,TRHI,,60000,hareruya2,AD4,,45000,15000,1.33
 ゲーチス,055/051,cardrush,BW8紫,,60000,hareruya2,BW8-p,,45000,15000,1.33
 ジャローダ,054/050,cardrush,BW5,,85000,hareruya2,BW5-o,,70000,15000,1.21
@@ -166,7 +166,6 @@ MゲンガーEX,011/049,cardrush,,,40000,yuyutei,MMBP,,29800,10200,1.34
 フラダリ,085/080,cardrush,XY2,,30000,yuyutei,XY2,,19800,10200,1.52
 N,180/171,bigweb,XY BEST,,160000,hareruya2,XY/171,,150000,10000,1.07
 R団のハッサムex,066/084,torecolo,RKDG,,80000,hareruya2,P3,,70000,10000,1.14
-おきがえピカチュウ,099/XY-P,yuyutei,xypromo-100,,110000,hareruya2,XY-P,,100000,10000,1.1
 アルセウス,020/022,cardrush,DPt-MRP09,,30000,hareruya2,PtRP,,20000,10000,1.5
 アルセウス,021/022,cardrush,DPt-MRP09,,30000,hareruya2,PtRP,,20000,10000,1.5
 アルセウス,022/022,cardrush,DPt-MRP09,,30000,hareruya2,PtRP,,20000,10000,1.5
@@ -261,9 +260,7 @@ MピジョットEX,097/087,cardrush,CP6,,35000,hareruya2,CP6,,30000,5000,1.17
 ルカリオ,015/DPt-P,cardrush,DPtP,,15000,hareruya2,Pt-P,,10000,5000,1.5
 ルギア,102/171,cardrush,XY,ミラー/ハイクラスパック仕様,55000,hareruya2,XY/171-M,ミラー,50000,5000,1.1
 パルキア,006/012,cardrush,CPs,,7400,hareruya2,PtC-S,,2500,4900,2.96
-アルセウス,005/017,cardrush,DPt4-Sgf,,8500,hareruya2,Pt4S-gf,,4000,4500,2.12
 サンド,016/018,torecolo,MOMP,,7000,hareruya2,eM,,2500,4500,2.8
-バシャーモ,022/096,cardrush,DPt1-B,,8500,hareruya2,Pt1,,4000,4500,2.12
 ビッパ,014/DP-P,cardrush,PROMO,,5900,hareruya2,DP-P,,1500,4400,3.93
 ヨノワール,094/DP-P,cardrush,PROMO,,7400,hareruya2,DP-P,,3000,4400,2.47
 ファイヤー&サンダー&フリーザーGX,066/054,torecolo,SM10B,,22000,yuyutei,SM10b,,17800,4200,1.24
@@ -273,7 +270,6 @@ MピジョットEX,097/087,cardrush,CP6,,35000,hareruya2,CP6,,30000,5000,1.17
 ゴマゾウ,009/L-P,cardrush,その他,,10000,hareruya2,L-P,,6000,4000,1.67
 ゴローニャex,048/080,torecolo,MVSA,,10000,hareruya2,ADEX,,6000,4000,1.67
 ディアルガ,042/DP-P,cardrush,PROMO,,10000,hareruya2,DP-P,,6000,4000,1.67
-バシャーモ,022/096,torecolo,PT1,,8000,hareruya2,Pt1,,4000,4000,2.0
 メロエッタEX,025/020,cardrush,SC,,30000,hareruya2,SC,,26000,4000,1.15
 ユレイドルex,009/080,torecolo,MVSA,,10000,hareruya2,ADEX,,6000,4000,1.67
 リザードン,003/032,torecolo,CLL,,25000,hareruya2,CLL,,21000,4000,1.19
@@ -290,6 +286,7 @@ MピジョットEX,097/087,cardrush,CP6,,35000,hareruya2,CP6,,30000,5000,1.17
 カメックス&ポッチャマGX,070/064,torecolo,SM11A,,53000,yuyutei,SM11a,,49800,3200,1.06
 ガブリアス&ギラティナGX,060/054,torecolo,SM10A,,43000,yuyutei,SM10a,,39800,3200,1.08
 ライチュウ,005/015,cardrush,DPt-GBpi,,3600,hareruya2,PM,,500,3100,7.2
+ブラッキー,161/S-P,hareruya2,S-P,,7000,yuyutei,spromo-200,,3980,3020,1.76
 MレックウザEX,024/025,bigweb,s8a,,14000,hareruya2,S8a-P,,11000,3000,1.27
 ゲーチス,055/051,torecolo,BW8,,48000,hareruya2,BW8-p,,45000,3000,1.07
 サマヨールex,006/015,torecolo,QCPC,,10000,hareruya2,PQ-p,,7000,3000,1.43
@@ -379,6 +376,7 @@ MクチートEX,186/XY-P,cardrush,その他,,10000,yuyutei,xypromo-200,,7980,202
 基本鋼エネルギー,029/DPt-P,cardrush,その他,DPキラ,6000,hareruya2,Pt-P,,4500,1500,1.33
 ハヤシガメ,052/DP-P,cardrush,PROMO,,4400,hareruya2,DP-P,,3000,1400,1.47
 モウカザル,053/DP-P,cardrush,PROMO,,4400,hareruya2,DP-P,,3000,1400,1.47
+ヒトカゲ,166/150,hareruya2,SM8b,,4800,yuyutei,SM8b,,3480,1320,1.38
 MレックウザEX,024/025,bigweb,s8a,,14000,yuyutei,S8a-P,,12800,1200,1.09
 ソルガレオ&ルナアーラGX,070/049,torecolo,SM11B,,21000,yuyutei,SM11b,,19800,1200,1.06
 ヒガナ,059/053,hareruya2,SM6a,,41000,yuyutei,SM6a,,39800,1200,1.03
@@ -388,7 +386,9 @@ MレックウザEX,024/025,bigweb,s8a,,14000,yuyutei,S8a-P,,12800,1200,1.09
 ブースター,011/090,cardrush,DPt2-B,,3600,hareruya2,Pt2,,2500,1100,1.44
 MジュカインEX,007/171,cardrush,XY,,3500,yuyutei,HP,,2480,1020,1.41
 カメックスEX,234/XY-P,dorasuta,,,4000,yuyutei,xypromo-300,,2980,1020,1.34
-ブラッキー,161/S-P,hareruya2,S-P,,7000,yuyutei,spromo-200,,5980,1020,1.17
+ヒトカゲ,166/150,cardrush,sm8b,,4500,yuyutei,SM8b,,3480,1020,1.29
+ヒトカゲ,166/150,bigweb,SM8b,,4500,yuyutei,SM8b,,3480,1020,1.29
+ブラッキー,161/S-P,cardrush,その他,,5000,yuyutei,spromo-200,,3980,1020,1.26
 ミュウVMAX,280/184,torecolo,S8B,,11000,yuyutei,S8b,,9980,1020,1.1
 ミュウツーV,273/S-P,bigweb,S-P,,6000,yuyutei,spromo-300,,4980,1020,1.2
 メタグロスEX,101/XY-P,cardrush,その他,,6000,yuyutei,xypromo-200,,4980,1020,1.2
@@ -533,9 +533,9 @@ MルカリオEX,075/131,cardrush,その他,,7000,yuyutei,CP4,キラ,6980,20,1.0
 ニドキングBREAK,044/087,cardrush,CP6,,5000,yuyutei,CP6,,4980,20,1.0
 ハイパーボール,103/131,hareruya2,CP4,,4000,yuyutei,CP4,キラ,3980,20,1.01
 ハッサムGX,233/150,hareruya2,SM8b,,6000,yuyutei,SM8b,,5980,20,1.0
-ヒトカゲ,003/032,hareruya2,CP3,,7000,yuyutei,CP3,キラ,6980,20,1.0
 ピカチュウ,001/028,bigweb,s8a,ミラー,3500,yuyutei,S8a,ミラー,3480,20,1.01
 ピカチュウ,036/131,cardrush,CP4,ミラー,7000,yuyutei,CP4,キラ,6980,20,1.0
+ブラッキー,161/S-P,bigweb,S-P,,4000,yuyutei,spromo-200,,3980,20,1.01
 ミュウVMAX,280/184,cardrush,S8b,,10000,yuyutei,S8b,,9980,20,1.0
 ミュウツー,049/087,hareruya2,CP6,,9000,yuyutei,CP6,,8980,20,1.0
 ミュウツーEX,022/025,torecolo,S8A,,5000,yuyutei,S8a-P,,4980,20,1.0
