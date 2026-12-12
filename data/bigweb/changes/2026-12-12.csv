@@ -1,0 +1,5 @@
+change,item_id,name,variant,set_code,number,old_buy,new_buy,old_sell,new_sell
+down,3039081,ムサシとコジロウ,,SM10b,062/054,20000,16000,,
+down,3063661,ホミカ,状態A-,SM12a,197/173,5000,4000,,
+removed,3505914,ウッウ,,MC,210/742,5,,,
+removed,3548696,カリキリ,,M5,082/081,100,,,
