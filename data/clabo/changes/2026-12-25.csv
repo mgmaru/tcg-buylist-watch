@@ -1,0 +1,5 @@
+change,item_id,name,variant,set_code,number,old_buy,new_buy,old_sell,new_sell
+down,105353,メガルカリオZex,,M7,110/078,8600,8000,,
+down,105355,コルニの本気,,M7,112/078,1800,1300,,
+down,105356,マキシの熱血,,M7,113/078,1200,1000,,
+up,105362,メガルカリオZex,,M7,096/078,1200,1300,,
